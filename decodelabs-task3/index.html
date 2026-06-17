@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Management Layout | Task 3</title>
+    <link rel="stylesheet" href="styling.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">DecodeLabs</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Data Management Systems</h1>
+            <p>Advanced layouts incorporating data visualization, secure input validation, and structural tracking grids.</p>
+            <button class="btn">View Tasks</button>
+        </section>
+
+        <div class="wrapper">
+            <div class="main-content">
+                <article class="content-panel">
+                    <h2>Task Submission Portal</h2>
+                    <p class="section-intro">Fill out the form details below to register your current progress metric parameters.</p>
+                    
+                    <form action="#" method="POST" class="custom-form">
+                        <div class="form-group">
+                            <label for="username">Full Name</label>
+                            <input type="text" id="username" name="username" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="useremail">Email Address</label>
+                            <input type="email" id="useremail" name="useremail" placeholder="name@domain.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="track">Select Training Track</label>
+                            <select id="track" name="track" required>
+                                <option value="" disabled selected>Choose your track...</option>
+                                <option value="frontend">Frontend Development</option>
+                                <option value="backend">Backend Engineering</option>
+                                <option value="fullstack">Full-Stack Architecture</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="usermessage">Project Description</label>
+                            <textarea id="usermessage" name="usermessage" rows="4" placeholder="Tell us about your task objectives..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit Request</button>
+                    </form>
+                </article>
+
+                <article class="table-panel">
+                    <h2>Recent Submission Records</h2>
+                    <p class="section-intro">Monitor real-time task assessment status, deployment tracks, and core evaluation phases.</p>
+                    
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Task ID</th>
+                                    <th>Track System</th>
+                                    <th>Deployment Phase</th>
+                                    <th>Status Value</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Task 01</td>
+                                    <td>Frontend Web</td>
+                                    <td>Production Cloud</td>
+                                    <td><span class="badge status-verified">Verified</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Task 02</td>
+                                    <td>Interface Core</td>
+                                    <td>Staging Cluster</td>
+                                    <td><span class="badge status-pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Task 03</td>
+                                    <td>Data Engine</td>
+                                    <td>Development Env</td>
+                                    <td><span class="badge status-progress">In Progress</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+            </div>
+
+            <aside class="side-panel">
+                <h3>Task 3 Objectives</h3>
+                <p>Integrate cleanly aligned tabular datasets within structured wrappers while maintaining responsive scaling capabilities across all layouts.</p>
+                <hr class="divider">
+                <h3>System Status</h3>
+                <p>All database clusters, validation pipelines, and secure input filters are live and active.</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>Training Track Portfolio &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
